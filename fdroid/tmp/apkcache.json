@@ -64,7 +64,7 @@
     "added": 1796059397.584604
   },
   "org.lineageos.twelve_2026120115.apk": {
-    "hash": "66cf3862c28a94f1cf6b16d6035ee0ae63f236c2109ecdef0a908d3fe7ee8b0a",
+    "hash": "eae97b3ece15c3b0ebd6af019233d9ddefbdfecaeec8cf67dc3d66c22cbc782b",
     "hashType": "sha256",
     "uses-permission": [
       [
@@ -119,10 +119,10 @@
     "versionName": "lineage-24.0-c22c3f6ed5c7",
     "minSdkVersion": 30,
     "targetSdkVersion": 36,
-    "sig": "2ca7470f9404548b336135f4077078ad",
-    "signer": "05ec306f86e08da723d61286d1966afb7e2c8acd810f849103ce635c1b8b60bf",
+    "sig": "1e38f4a3e97fbaf73571a63d29a38e4d",
+    "signer": "e33aa8ee27975b87e2b2662979e5c75ee8e010087ab32ee4cdaedaa99365dadb",
     "size": 7282786,
     "apkName": "org.lineageos.twelve_2026120115.apk",
-    "added": 1796170634.028333
+    "added": 1796275920.498203
   }
 }
