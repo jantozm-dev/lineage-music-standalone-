@@ -256,5 +256,71 @@
     "size": 7323746,
     "apkName": "org.lineageos.twelve_2026121917.apk",
     "added": 1797944412.11118
+  },
+  "org.lineageos.twelve_2026121918.apk": {
+    "hash": "030be343b5b08eff567a120f69c5d0b9b9595250d924c88febfd293dd6d828e4",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.ACCESS_LOCAL_NETWORK",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        null
+      ],
+      [
+        "android.permission.INTERNET",
+        null
+      ],
+      [
+        "android.permission.MANAGE_MEDIA",
+        null
+      ],
+      [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        32
+      ],
+      [
+        "android.permission.READ_MEDIA_AUDIO",
+        null
+      ],
+      [
+        "android.permission.RECORD_AUDIO",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "org.lineageos.twelve.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "org.lineageos.twelve",
+    "versionCode": 2026121918,
+    "name": "Music",
+    "versionName": "lineage-24.0-c8f3a1881ed0",
+    "minSdkVersion": 30,
+    "targetSdkVersion": 37,
+    "sig": "6967ad2a35e103e7afbf0cfcbf997723",
+    "signer": "0ee8d5c0f025ee9ec4a3da397d5122136dc0858583f885f3f38e70be17967cfd",
+    "size": 7327842,
+    "apkName": "org.lineageos.twelve_2026121918.apk",
+    "added": 1798029641.506841
   }
 }
